@@ -1,0 +1,22 @@
+Statin Therapy Guidelines for Cardiovascular Prevention - 2025
+
+Section 1: Risk Stratification
+- Very High Risk: Established ASCVD with multiple events
+- High Risk: Established ASCVD or LDL-C ≥ 190 mg/dL
+- Moderate Risk: Diabetes aged 40-75 years
+- Low Risk: All other patients
+
+Section 2: Intensity Recommendations
+- High-Intensity: Atorvastatin 40-80mg or Rosuvastatin 20-40mg
+- Moderate-Intensity: Atorvastatin 10-20mg, Rosuvastatin 5-10mg
+- Target LDL-C reduction: ≥ 50% for high-risk patients
+
+Section 3: Monitoring
+- Baseline liver function tests
+- Lipid panel at 4-12 weeks after initiation
+- Monitor for muscle symptoms
+
+Section 4: Special Considerations
+- Drug interactions with CYP3A4 inhibitors
+- Avoid in pregnancy
+- Consider CoQ10 supplementation for muscle symptoms

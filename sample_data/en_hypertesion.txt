@@ -1,0 +1,27 @@
+Hypertension Clinical Practice Guidelines - 2025
+
+Section 1: Classification
+- Normal: < 120/80 mmHg
+- Elevated: 120-129/< 80 mmHg
+- Stage 1: 130-139/80-89 mmHg
+- Stage 2: ≥ 140/90 mmHg
+
+Section 2: Treatment Thresholds
+- Initiate pharmacological therapy at ≥ 130/80 mmHg for patients with CVD or high risk
+- Initiate at ≥ 140/90 mmHg for low-risk patients
+
+Section 3: First-Line Medications
+- Thiazide diuretics
+- ACE inhibitors or ARBs
+- Calcium channel blockers
+
+Section 4: Lifestyle Modifications
+- Sodium restriction: < 2,300 mg/day (ideally < 1,500 mg/day)
+- DASH diet recommended
+- Physical activity: 150 minutes moderate-intensity per week
+- Weight loss for overweight patients
+
+Section 5: Special Populations
+- Diabetes: Target < 130/80 mmHg
+- CKD: ACE inhibitor or ARB preferred
+- Elderly: Individualize targets based on frailty

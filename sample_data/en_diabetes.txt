@@ -1,0 +1,27 @@
+Type 2 Diabetes Management Guidelines - 2025 Update
+
+Section 1: Diagnosis Criteria
+- Fasting plasma glucose ≥ 126 mg/dL (7.0 mmol/L)
+- HbA1c ≥ 6.5% (48 mmol/mol)
+- 2-hour plasma glucose ≥ 200 mg/dL during OGTT
+- Random plasma glucose ≥ 200 mg/dL with symptoms
+
+Section 2: First-Line Treatment
+- Metformin is recommended as initial pharmacological therapy
+- Lifestyle modifications including diet and exercise should accompany medication
+- Target HbA1c should be individualized, generally < 7.0% for most adults
+
+Section 3: Cardiovascular Risk Management
+- SGLT2 inhibitors or GLP-1 receptor agonists recommended for patients with established CVD
+- Blood pressure target: < 130/80 mmHg
+- Statin therapy recommended for most patients aged 40-75 years
+
+Section 4: Monitoring
+- HbA1c testing every 3-6 months
+- Annual screening for retinopathy, nephropathy, and neuropathy
+- Foot examination at every visit
+
+Section 5: Patient Education
+- Self-monitoring of blood glucose as appropriate
+- Recognition and management of hypoglycemia
+- Importance of medication adherence
